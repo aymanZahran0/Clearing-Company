@@ -94,7 +94,7 @@ describe("ContactCtaSection", () => {
 
     expect(whatsappLink).toHaveAttribute(
       "href",
-      expect.stringContaining("https://wa.me/+966502266402?text="),
+      expect.stringContaining("https://wa.me/+966500000000?text="),
     );
     expect(whatsappLink).toHaveAttribute("target", "_blank");
   });
